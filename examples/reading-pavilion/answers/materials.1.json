@@ -1,0 +1,9 @@
+{"materials": {
+ "floor": {"color": "#b8a68c", "roughness": 0.55, "metallic": 0.0},
+ "wall": {"color": "#e9e3d6", "roughness": 0.95, "metallic": 0.0},
+ "ribs": {"color": "#b5814d", "roughness": 0.6, "metallic": 0.0},
+ "long-table": {"color": "#7a4e2d", "roughness": 0.4, "metallic": 0.0},
+ "benches": {"color": "#8a5a34", "roughness": 0.5, "metallic": 0.0},
+ "shelves": {"color": "#9a6a52", "roughness": 0.7, "metallic": 0.0},
+ "lanterns": {"color": "#ffdca8", "roughness": 0.9, "metallic": 0.0},
+ "trees": {"color": "#4f6b3a", "roughness": 0.9, "metallic": 0.0}}}

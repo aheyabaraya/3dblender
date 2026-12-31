@@ -1,0 +1,8 @@
+{"elements": [
+ {"id": "ribs", "kind": "rib", "role": "main", "size": [6.4, 0.16, 3.8], "count": 5, "why": "the canopy: what trees do overhead"},
+ {"id": "long-table", "kind": "table", "role": "support", "size": [3.2, 0.95, 0.74], "count": 1, "why": "one table to share"},
+ {"id": "benches", "kind": "bench", "role": "support", "size": [2.8, 0.38, 0.45], "count": 2, "why": "seats without a front or a back"},
+ {"id": "shelves", "kind": "shelf", "role": "support", "size": [1.7, 0.32, 2.1], "count": 3, "why": "books along the closed side"},
+ {"id": "lanterns", "kind": "lantern", "role": "support", "size": [0.62, 0.62, 0.5], "count": 3, "why": "warm light at reading height"},
+ {"id": "trees", "kind": "planter", "role": "support", "size": [1.2, 1.2, 2.3], "count": 2, "why": "the park comes in"}
+]}

@@ -1,0 +1,19 @@
+# The whole workflow. The engine names no node and no order: change this file and the graph changes.
+#
+# needs    what must be accepted first
+# returns  failure class -> the node that owns it. A problem of any other class goes back to the node itself.
+entry: brief
+max_returns: 3          # after this many returns of one node a person is asked
+stages: [concept, layout, look]
+nodes:
+  - {id: brief,     stage: concept, kind: model,   needs: []}
+  - {id: elements,  stage: concept, kind: model,   needs: [brief]}
+  - {id: layout,    stage: layout,  kind: model,   needs: [elements], returns: {element: elements}}
+  - {id: graybox,   stage: layout,  kind: blender, needs: [layout], returns: {placement: layout}}
+  - {id: materials, stage: look,    kind: model,   needs: [graybox]}
+  - {id: light,     stage: look,    kind: model,   needs: [graybox]}
+  - id: render
+    stage: look
+    kind: blender
+    needs: [materials, light]
+    returns: {light: light, placement: layout}

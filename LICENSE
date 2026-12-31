@@ -1,0 +1,16 @@
+Copyright (c) 2026 aheyabaraya. All rights reserved.
+
+This repository is public so that it can be read. No license is granted.
+
+Except for the files named below, no part of it (code, prompts, documents,
+images or other files) may be used, copied, modified, published, distributed,
+sublicensed or sold without prior written permission from the copyright holder.
+Rights that GitHub's Terms of Service give to its users, such as viewing and
+forking on GitHub, are not affected.
+
+Exception: src/sceneloop/blender_scripts/ runs inside Blender and is licensed
+under the GNU General Public License, version 3 or later. Its text is in
+src/sceneloop/blender_scripts/COPYING.
+
+Third-party packages are not part of this repository and stay under their own
+licenses.
